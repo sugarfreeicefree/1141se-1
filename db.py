@@ -10,7 +10,7 @@ dbPort=5432
 DATABASE_URL = f"dbname={defaultDB} user={dbUser} password={dbPassword} host={dbHost} port={dbPort}"
 #DATABASE_URL = f"postgresql://{dbUser}:{dbPassword}@{dbHost}:{dbPort}/{defaultDB}"
 
-#宣告變數，預設為None
+#宣告變數，預設為None 
 _pool: AsyncConnectionPool | None = None
 
 #取得DB連線物件
